@@ -1,0 +1,20 @@
+{
+  "name": "sageintacctsdk",
+  "package": "sageintacctsdk",
+  "version": "1.0.0",
+  "title": "مكتبة sageintacctsdk للغة APL",
+  "description": "مكتبة sageintacctsdk للغة APL. كلمات عربية للغة APL تلف حزمة sageintacctsdk.",
+  "entry": "sageintacctsdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sageintacctsdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sageintacctsdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sageintacctsdk"
+}
